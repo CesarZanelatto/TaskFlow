@@ -1,0 +1,19 @@
+body {
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+header,
+main {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+main section {
+    width: 100%;
+}
